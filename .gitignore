@@ -6,8 +6,7 @@ env/
 # Ignore Python cache files
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
+
 
 # Ignore Jupyter checkpoints
 .ipynb_checkpoints
@@ -19,3 +18,5 @@ Thumbs.db
 # Ignore VS Code & PyCharm settings
 .vscode/
 .idea/
+*.pkl
+*.log
