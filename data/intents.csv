@@ -1,0 +1,29 @@
+intent,text
+greeting,hi
+greeting,hello
+greeting,hey
+greeting,good morning
+greeting,good evening
+affirm,yes
+affirm,yeah
+affirm,sure
+deny,no
+deny,not now
+search_hotel,i want to book a hotel
+search_hotel,looking for hotels
+search_hotel,find hotels
+provide_state,in Tamil Nadu
+provide_state,in Karnataka
+provide_state,in Delhi
+provide_district,in Salem district
+provide_district,in Bangalore district
+ask_rooms,what rooms are available
+ask_facilities,what facilities do you have
+provide_preferences,i want a single room
+provide_preferences,family room with breakfast
+provide_preferences,near the beach
+provide_details,my name is Mohan
+provide_details,phone number is 9876543210
+confirm_booking,please confirm
+goodbye,thank you
+goodbye,bye
